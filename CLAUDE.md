@@ -39,7 +39,7 @@ Site corporate multilingue d'**ARROW HOME GROUP** (construction, rénovation, am
 1. Supabase « Arrow Home » relancé le 21/10/2026 (AYZORA AI mis en pause à la demande du client). Migrations appliquées, empreinte du jeton enregistrée, variables Vercel (Production + Preview) : SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, LEAD_RPC_TOKEN, LEAD_IP_SALT. Reste : confirmer un envoi réel depuis le site
 2. Photos réelles (diaporama, expertises, réalisations) avec droits d'usage
 3. Pousser ce code sur GitHub `cisscheikhmb42-jpg/Arrow-Home-Group` (contient une ancienne version), relier Vercel, déployer en Preview puis production ; puis supprimer les 5 anciens projets Vercel arrow-home-* (avec accord)
-4. Nom de domaine définitif → `NEXT_PUBLIC_SITE_URL`
+4. Nom de domaine : https://www.arrowhomegroupsenegal.com (LWS, rattaché à Vercel ; l’apex redirige vers www), `NEXT_PUBLIC_SITE_URL` défini en Production et Preview
 5. Mentions légales : ajouter RCCM, NINEA, responsable de publication quand fournis
 6. Migration Next.js 16 (avis de sécurité postcss) dans une branche dédiée
 7. Espace admin (Supabase Auth) seulement si nécessaire

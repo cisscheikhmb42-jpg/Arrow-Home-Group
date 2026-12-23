@@ -78,6 +78,6 @@ Créer un compte Resend, vérifier le domaine `arrowhome.cc`, puis renseigner `R
 1. Pousser ce dossier sur le dépôt GitHub `cisscheikhmb42-jpg/Arrow-Home-Group` (il contient aujourd'hui une ancienne version différente : utiliser une nouvelle branche puis une pull request).
 2. Dans Vercel, projet `arrow-home` → Settings → Git → connecter ce dépôt. Framework : Next.js ; commande de build : `next build` (par défaut).
 3. Ajouter les variables d'environnement ci-dessus, puis déployer d'abord en **Preview**, vérifier, et promouvoir en production.
-4. Nom de domaine : l'ajouter dans Vercel → Domains, puis définir `NEXT_PUBLIC_SITE_URL` avec l'adresse définitive.
+4. Nom de domaine : https://www.arrowhomegroupsenegal.com (rattaché à Vercel, `NEXT_PUBLIC_SITE_URL` défini).
 
 Sécurité, tests et points restants : voir `docs/SECURITE.md` et `docs/RAPPORT.md`.

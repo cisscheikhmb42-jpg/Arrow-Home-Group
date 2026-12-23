@@ -2,8 +2,8 @@
 export const site = {
   name: "Arrow Home",
   legalName: "ARROW HOME GROUP",
-  /** Domaine public. À définir dans Vercel (NEXT_PUBLIC_SITE_URL) quand le nom de domaine définitif est branché. */
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://arrow-home.vercel.app").replace(/\/$/, ""),
+  /** Domaine public (NEXT_PUBLIC_SITE_URL dans Vercel), par défaut le domaine définitif. */
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.arrowhomegroupsenegal.com").replace(/\/$/, ""),
   phone: "+221 78 715 54 54",
   phoneHref: "tel:+221787155454",
   whatsapp: "221787155454",
